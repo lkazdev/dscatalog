@@ -1,4 +1,6 @@
-package com.devsuperior.dscatalog.entities;
+package com.devsuperior.dscatalog.dto;
+
+import com.devsuperior.dscatalog.entities.Category;
 
 public class CategoryDTO {
 
