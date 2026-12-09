@@ -2,6 +2,8 @@ package com.devsuperior.dscatalog.dto;
 
 import com.devsuperior.dscatalog.entities.Role;
 import com.devsuperior.dscatalog.entities.User;
+import jakarta.validation.constraints.Email;
+import jakarta.validation.constraints.NotEmpty;
 
 import java.io.Serializable;
 import java.util.HashSet;
@@ -11,8 +13,12 @@ public class UserDTO implements Serializable {
 
 
     private Long id;
+
+    @NotEmpty(message = "Campo obrigatório")
     private String firstName;
     private String lastName;
+
+    @Email(message = "Favor entrar um email válido")
     private String email;
 
     private Set<RoleDTO> roles = new HashSet<>();
