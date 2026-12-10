@@ -11,7 +11,6 @@ import java.util.Set;
 
 public class UserDTO implements Serializable {
 
-
     private Long id;
 
     @NotEmpty(message = "Campo obrigatório")
