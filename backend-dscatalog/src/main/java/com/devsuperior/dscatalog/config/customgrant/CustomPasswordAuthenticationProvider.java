@@ -5,8 +5,8 @@ import java.util.HashSet;
 import java.util.Set;
 import java.util.stream.Collectors;
 
-import com.devsuperior.demo.config.customgrant.CustomPasswordAuthenticationToken;
-import com.devsuperior.demo.config.customgrant.CustomUserAuthorities;
+import com.devsuperior.dscatalog.config.customgrant.CustomPasswordAuthenticationToken;
+import com.devsuperior.dscatalog.config.customgrant.CustomUserAuthorities;
 import org.springframework.security.authentication.AuthenticationProvider;
 import org.springframework.security.core.Authentication;
 import org.springframework.security.core.AuthenticationException;
